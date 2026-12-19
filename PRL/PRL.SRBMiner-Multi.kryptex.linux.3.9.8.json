@@ -12,7 +12,7 @@
         "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl://prl.kryptex.network:8048,stratum+ssl://prl-hk.kryptex.network:8048,stratum+ssl://prl-eu.kryptex.network:8048",
         "pass": "x",
-        "user_config": "--disable-cpu --algorithm pearlhash --pool prl.kryptex.network:8048,prl-hk.kryptex.network:8048,prl-eu.kryptex.network:8048 --tls true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+        "user_config": "--disable-cpu --algorithm pearlhash --pool stratum+ssl://prl.kryptex.network:8048!stratum+ssl://prl-hk.kryptex.network:8048!stratum+ssl://prl-eu.kryptex.network:8048 --wallet %WAL%.%WORKER_NAME% --password x"
       }
     }
   ]

@@ -457,12 +457,13 @@ def build_user_config(miner_key, coin, algo, pools):
         return f'--algorithm {algo}'
     if miner_key == 'SRBMiner-Multi':
         # Official srbminer_custom h-config.sh ONLY reads CUSTOM_USER_CONFIG.
-        # Comma-separated --pool & --tls give ordered multi-pool failover.
-        hosts = ','.join(_strip_scheme(u) for u in pools)
-        tls_list = ','.join('true' if _is_tls(u) else 'false' for u in pools)
+        # SRBMiner-Multi uses '!' as failover pool separator (not ',').
+        # Use stratum+ssl:// per pool so standalone HiveOS/SRBMiner enables TLS, and
+        # omit --tls because RigeOS Server automatically appends --tls true/false for srbminer_custom.
+        pool_list = '!'.join(pools)
         return (
-            f'--disable-cpu --algorithm {algo} --pool {hosts} '
-            f'--tls {tls_list} --wallet %WAL%.%WORKER_NAME% --password x'
+            f'--disable-cpu --algorithm {algo} --pool {pool_list} '
+            f'--wallet %WAL%.%WORKER_NAME% --password x'
         )
     return ''
 

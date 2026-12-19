@@ -12,7 +12,7 @@
         "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl://fast-hk1.innovpool.com:23843,stratum+ssl://fast-hk2.innovpool.com:23843,stratum+ssl://hk.innovpool.com:23843,stratum+ssl://hk2.innovpool.com:23843",
         "pass": "x",
-        "user_config": "--disable-cpu --algorithm noid --pool fast-hk1.innovpool.com:23843,fast-hk2.innovpool.com:23843,hk.innovpool.com:23843,hk2.innovpool.com:23843 --tls true,true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+        "user_config": "--disable-cpu --algorithm noid --pool stratum+ssl://fast-hk1.innovpool.com:23843!stratum+ssl://fast-hk2.innovpool.com:23843!stratum+ssl://hk.innovpool.com:23843!stratum+ssl://hk2.innovpool.com:23843 --wallet %WAL%.%WORKER_NAME% --password x"
       }
     }
   ]

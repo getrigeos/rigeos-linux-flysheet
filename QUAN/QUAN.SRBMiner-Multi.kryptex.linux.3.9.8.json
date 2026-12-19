@@ -12,7 +12,7 @@
         "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl://qtc.kryptex.network:8049,stratum+ssl://qtc-hk.kryptex.network:8049,stratum+ssl://qtc-eu.kryptex.network:8049",
         "pass": "x",
-        "user_config": "--disable-cpu --algorithm quantus --pool qtc.kryptex.network:8049,qtc-hk.kryptex.network:8049,qtc-eu.kryptex.network:8049 --tls true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+        "user_config": "--disable-cpu --algorithm quantus --pool stratum+ssl://qtc.kryptex.network:8049!stratum+ssl://qtc-hk.kryptex.network:8049!stratum+ssl://qtc-eu.kryptex.network:8049 --wallet %WAL%.%WORKER_NAME% --password x"
       }
     }
   ]

@@ -155,9 +155,13 @@ def main():
         # Miner-specific Linux contract
         uc = mc.get('user_config', '')
         if miner == 'srbminer_custom':
-            for flag in ('--algorithm', '--pool', '--tls', '--wallet', '%WAL%.%WORKER_NAME%'):
+            for flag in ('--algorithm', '--pool', '--wallet', '%WAL%.%WORKER_NAME%'):
                 if flag not in uc:
                     errors.append(f'{rel}: srbminer_custom user_config missing {flag}')
+            if '--tls' in uc:
+                errors.append(f'{rel}: srbminer_custom user_config must omit --tls (RigeOS Server appends --tls automatically)')
+            if len(pool_urls) > 1 and '!' not in uc:
+                errors.append(f'{rel}: srbminer_custom multi-pool must use "!" failover separator')
         elif miner == 'invminer':
             if not uc.startswith('--coin '):
                 errors.append(f'{rel}: invminer user_config must start with --coin')

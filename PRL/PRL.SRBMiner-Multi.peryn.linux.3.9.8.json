@@ -12,7 +12,7 @@
         "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl://pool.peryn.ai:3443,stratum+ssl://hk.pool.peryn.ai:3443,stratum+ssl://us.pool.peryn.ai:3443",
         "pass": "x",
-        "user_config": "--disable-cpu --algorithm pearlhash --pool pool.peryn.ai:3443,hk.pool.peryn.ai:3443,us.pool.peryn.ai:3443 --tls true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+        "user_config": "--disable-cpu --algorithm pearlhash --pool stratum+ssl://pool.peryn.ai:3443!stratum+ssl://hk.pool.peryn.ai:3443!stratum+ssl://us.pool.peryn.ai:3443 --wallet %WAL%.%WORKER_NAME% --password x"
       }
     }
   ]
