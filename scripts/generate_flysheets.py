@@ -29,8 +29,8 @@ MINERS = {
     'INVminer': {
         'label': 'INVminer',
         'miner': 'invminer',
-        'software_version': '2.3.0.11',
-        'install_url': 'https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.11/invminer-2.3.0.11.tar.gz',
+        'software_version': '2.3.0.12',
+        'install_url': 'https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.12/invminer-2.3.0.12.tar.gz',
         'release_page': 'https://github.com/getrigeos/INVminer-Release/releases/latest',
     },
     'ForgeMiner': {
