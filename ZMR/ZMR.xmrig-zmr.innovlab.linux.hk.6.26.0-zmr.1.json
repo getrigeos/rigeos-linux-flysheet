@@ -4,12 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://fast-hk1.innovpool.com:24443",
-        "stratum+ssl://fast-hk2.innovpool.com:24443",
-        "stratum+ssl://hk.innovpool.com:24443",
-        "stratum+ssl://hk2.innovpool.com:24443"
-      ],
       "miner_config": {
         "miner": "xmrig-zmr",
         "software_version": "6.26.0-zmr.1",

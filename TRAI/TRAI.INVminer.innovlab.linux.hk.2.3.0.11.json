@@ -4,12 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://fast-hk1.innovpool.com:24243",
-        "stratum+ssl://fast-hk2.innovpool.com:24243",
-        "stratum+ssl://hk.innovpool.com:24243",
-        "stratum+ssl://hk2.innovpool.com:24243"
-      ],
       "miner_config": {
         "miner": "invminer",
         "software_version": "2.3.0.11",

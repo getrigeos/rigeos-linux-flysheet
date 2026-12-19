@@ -4,9 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl-login://quantus.pearlfortune.org:7000"
-      ],
       "miner_config": {
         "miner": "pearlfortune",
         "software_version": "2.4.8",

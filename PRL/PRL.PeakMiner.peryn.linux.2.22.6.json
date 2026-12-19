@@ -4,11 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://pool.peryn.ai:3443",
-        "stratum+ssl://hk.pool.peryn.ai:3443",
-        "stratum+ssl://us.pool.peryn.ai:3443"
-      ],
       "miner_config": {
         "miner": "peakminer",
         "software_version": "2.22.6",

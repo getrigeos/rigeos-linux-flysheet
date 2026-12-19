@@ -4,12 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://fast-hk1.innovpool.com:23843",
-        "stratum+ssl://fast-hk2.innovpool.com:23843",
-        "stratum+ssl://hk.innovpool.com:23843",
-        "stratum+ssl://hk2.innovpool.com:23843"
-      ],
       "miner_config": {
         "miner": "ForgeMiner",
         "software_version": "2.2.0",

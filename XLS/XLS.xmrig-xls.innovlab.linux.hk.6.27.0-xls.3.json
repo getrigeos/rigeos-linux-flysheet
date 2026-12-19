@@ -4,12 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://fast-hk1.innovpool.com:24043",
-        "stratum+ssl://fast-hk2.innovpool.com:24043",
-        "stratum+ssl://hk.innovpool.com:24043",
-        "stratum+ssl://hk2.innovpool.com:24043"
-      ],
       "miner_config": {
         "miner": "xmrig-xls",
         "software_version": "6.27.0-xls.3",

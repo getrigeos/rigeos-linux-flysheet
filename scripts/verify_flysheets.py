@@ -120,10 +120,11 @@ def main():
         item = items[0]
         if item.get('miner') != 'custom':
             errors.append(f'{rel}: items[0].miner must be "custom"')
-        pool_urls = item.get('pool_urls')
-        if not isinstance(pool_urls, list) or not pool_urls:
-            errors.append(f'{rel}: items[0].pool_urls must be a non-empty list')
-            continue
+        if 'pool_urls' in item:
+            errors.append(
+                f'{rel}: Linux sheet must omit items[0].pool_urls so RigeOS Web UI import '
+                f'does not overwrite comma-separated miner_config.url with pool_urls[0]'
+            )
 
         mc = item.get('miner_config')
         if not isinstance(mc, dict):
@@ -144,8 +145,10 @@ def main():
             errors.append(f'{rel}: install_url must be official GitHub .tar.gz: {install_url!r}')
         if any(ord(c) < 32 for c in mc.get('url', '')):
             errors.append(f'{rel}: miner_config.url contains control character')
-        if mc.get('url') != ','.join(pool_urls):
-            errors.append(f'{rel}: miner_config.url must equal comma-joined pool_urls')
+        pool_urls = [u.strip() for u in mc.get('url', '').split(',') if u.strip()]
+        if not pool_urls:
+            errors.append(f'{rel}: miner_config.url has no pool endpoints')
+            continue
         if '%WAL%' not in mc.get('template', '') or '%WORKER_NAME%' not in mc.get('template', ''):
             errors.append(f'{rel}: template must include %WAL% and %WORKER_NAME%')
 

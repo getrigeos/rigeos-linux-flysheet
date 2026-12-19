@@ -4,11 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://fast1-ru.innovpool.com:23543",
-        "stratum+ssl://fast2-ru.innovpool.com:23543",
-        "stratum+ssl://eu3.innovpool.com:23543"
-      ],
       "miner_config": {
         "miner": "peakminer",
         "software_version": "2.22.6",

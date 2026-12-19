@@ -4,11 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://prl.kryptex.network:8048",
-        "stratum+ssl://prl-hk.kryptex.network:8048",
-        "stratum+ssl://prl-eu.kryptex.network:8048"
-      ],
       "miner_config": {
         "miner": "peakminer",
         "software_version": "2.22.6",

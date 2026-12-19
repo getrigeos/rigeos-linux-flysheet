@@ -4,11 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://fast-hk1.innovpool.com:23543",
-        "stratum+ssl://fast-hk2.innovpool.com:23543",
-        "stratum+ssl://hk.innovpool.com:23543"
-      ],
       "miner_config": {
         "miner": "srbminer_custom",
         "software_version": "3.9.8",

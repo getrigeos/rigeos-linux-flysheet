@@ -479,9 +479,11 @@ def build_sheet(coin, miner_key, pool_name, region, pool_lookup):
     algo = ALGOS[miner_key][coin]
     pools = POOLS[(coin, pool_lookup, region)]
     name = sheet_name(coin, miner_key, pool_name, region)
-    # Comma-separated CUSTOM_URL works natively across pearlfortune, invminer,
-    # ForgeMiner, peakminer, onezerominer, xmrig-zmr, xmrig-xls and passes
-    # RigeOS Server validatePoolURL (no newline control characters).
+    # On Linux (hive_custom), RigeOS Server passes miner_config.url verbatim to CUSTOM_URL
+    # and ignores items[0].pool_urls. Omitting pool_urls prevents the RigeOS Web UI import
+    # normalization from overwriting miner_config.url with pool_urls[0] and dropping backup
+    # endpoints. Comma-separated CUSTOM_URL works natively across pearlfortune, invminer,
+    # ForgeMiner, peakminer, onezerominer, xmrig-zmr, xmrig-xls and passes validatePoolURL.
     miner_cfg = {
         'miner': m['miner'],
         'software_version': m['software_version'],
@@ -500,7 +502,6 @@ def build_sheet(coin, miner_key, pool_name, region, pool_lookup):
         'items': [
             {
                 'miner': 'custom',
-                'pool_urls': list(pools),
                 'miner_config': miner_cfg,
             }
         ],

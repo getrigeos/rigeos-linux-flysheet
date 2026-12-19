@@ -4,10 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://global.pearlfortune.org:8888",
-        "stratum+ssl://jp.pearlfortune.org:8888"
-      ],
       "miner_config": {
         "miner": "srbminer_custom",
         "software_version": "3.9.8",

@@ -4,11 +4,6 @@
   "items": [
     {
       "miner": "custom",
-      "pool_urls": [
-        "stratum+ssl://qtc.kryptex.network:8049",
-        "stratum+ssl://qtc-hk.kryptex.network:8049",
-        "stratum+ssl://qtc-eu.kryptex.network:8049"
-      ],
       "miner_config": {
         "miner": "srbminer_custom",
         "software_version": "3.9.8",
