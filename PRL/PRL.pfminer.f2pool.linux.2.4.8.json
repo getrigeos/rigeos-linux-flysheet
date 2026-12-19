@@ -1,0 +1,21 @@
+{
+  "name": "PRL.pfminer.f2pool.linux.2.4.8",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+tcp://pearl.f2pool.com:5500"
+      ],
+      "miner_config": {
+        "miner": "pearlfortune",
+        "software_version": "2.4.8",
+        "install_url": "https://github.com/pearlfortune/pearl-miner/releases/download/v2.4.8/pearlfortune-v2.4.8.tar.gz",
+        "algo": "pearlhash",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+tcp://pearl.f2pool.com:5500",
+        "pass": "x"
+      }
+    }
+  ]
+}

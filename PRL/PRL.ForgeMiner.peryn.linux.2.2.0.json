@@ -1,0 +1,24 @@
+{
+  "name": "PRL.ForgeMiner.peryn.linux.2.2.0",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://pool.peryn.ai:3443",
+        "stratum+ssl://hk.pool.peryn.ai:3443",
+        "stratum+ssl://us.pool.peryn.ai:3443"
+      ],
+      "miner_config": {
+        "miner": "ForgeMiner",
+        "software_version": "2.2.0",
+        "install_url": "https://github.com/0xHashRaptor/ForgeMiner/releases/download/v2.2.0/ForgeMiner-2.2.0.tar.gz",
+        "algo": "pearlhash",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://pool.peryn.ai:3443,stratum+ssl://hk.pool.peryn.ai:3443,stratum+ssl://us.pool.peryn.ai:3443",
+        "pass": "x",
+        "user_config": "--algorithm pearlhash"
+      }
+    }
+  ]
+}

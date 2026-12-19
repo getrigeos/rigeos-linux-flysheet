@@ -1,0 +1,24 @@
+{
+  "name": "QUAN.SRBMiner-Multi.innovlab.linux.hk.3.9.8",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:23543",
+        "stratum+ssl://fast-hk2.innovpool.com:23543",
+        "stratum+ssl://hk.innovpool.com:23543"
+      ],
+      "miner_config": {
+        "miner": "srbminer_custom",
+        "software_version": "3.9.8",
+        "install_url": "https://github.com/doktor83/SRBMiner-Multi/releases/download/3.9.8/srbminer_custom-3.9.8.tar.gz",
+        "algo": "quantus",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23543,stratum+ssl://fast-hk2.innovpool.com:23543,stratum+ssl://hk.innovpool.com:23543",
+        "pass": "x",
+        "user_config": "--disable-cpu --algorithm quantus --pool fast-hk1.innovpool.com:23543,fast-hk2.innovpool.com:23543,hk.innovpool.com:23543 --tls true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+      }
+    }
+  ]
+}

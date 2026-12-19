@@ -1,0 +1,25 @@
+{
+  "name": "MCA.INVminer.innovlab.linux.eu.2.3.0.11",
+  "coin": "MCA",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast1-ru.innovpool.com:23943",
+        "stratum+ssl://fast2-ru.innovpool.com:23943",
+        "stratum+ssl://eu3.innovpool.com:23943",
+        "stratum+ssl://global.innovpool.com:23943"
+      ],
+      "miner_config": {
+        "miner": "invminer",
+        "software_version": "2.3.0.11",
+        "install_url": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.11/invminer-2.3.0.11.tar.gz",
+        "algo": "mca",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast1-ru.innovpool.com:23943,stratum+ssl://fast2-ru.innovpool.com:23943,stratum+ssl://eu3.innovpool.com:23943,stratum+ssl://global.innovpool.com:23943",
+        "pass": "x",
+        "user_config": "--coin mca"
+      }
+    }
+  ]
+}

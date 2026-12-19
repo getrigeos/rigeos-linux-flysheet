@@ -1,0 +1,24 @@
+{
+  "name": "NOID.ForgeMiner.innovlab.linux.eu.2.2.0",
+  "coin": "NOID",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast1-ru.innovpool.com:23843",
+        "stratum+ssl://fast2-ru.innovpool.com:23843",
+        "stratum+ssl://global.innovpool.com:23843"
+      ],
+      "miner_config": {
+        "miner": "ForgeMiner",
+        "software_version": "2.2.0",
+        "install_url": "https://github.com/0xHashRaptor/ForgeMiner/releases/download/v2.2.0/ForgeMiner-2.2.0.tar.gz",
+        "algo": "noid",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast1-ru.innovpool.com:23843,stratum+ssl://fast2-ru.innovpool.com:23843,stratum+ssl://global.innovpool.com:23843",
+        "pass": "x",
+        "user_config": "--algorithm noid"
+      }
+    }
+  ]
+}

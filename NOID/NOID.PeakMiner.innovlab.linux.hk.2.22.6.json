@@ -1,0 +1,24 @@
+{
+  "name": "NOID.PeakMiner.innovlab.linux.hk.2.22.6",
+  "coin": "NOID",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:23843",
+        "stratum+ssl://fast-hk2.innovpool.com:23843",
+        "stratum+ssl://hk.innovpool.com:23843",
+        "stratum+ssl://hk2.innovpool.com:23843"
+      ],
+      "miner_config": {
+        "miner": "peakminer",
+        "software_version": "2.22.6",
+        "install_url": "https://github.com/peakminer/peakminer/releases/download/v2.22.6/peakminer-2.22.6.tar.gz",
+        "algo": "parano1d",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23843,stratum+ssl://fast-hk2.innovpool.com:23843,stratum+ssl://hk.innovpool.com:23843,stratum+ssl://hk2.innovpool.com:23843",
+        "pass": "x"
+      }
+    }
+  ]
+}

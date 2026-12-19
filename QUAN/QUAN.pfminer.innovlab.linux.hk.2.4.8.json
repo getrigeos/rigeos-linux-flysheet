@@ -1,0 +1,23 @@
+{
+  "name": "QUAN.pfminer.innovlab.linux.hk.2.4.8",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:23543",
+        "stratum+ssl://fast-hk2.innovpool.com:23543",
+        "stratum+ssl://hk.innovpool.com:23543"
+      ],
+      "miner_config": {
+        "miner": "pearlfortune",
+        "software_version": "2.4.8",
+        "install_url": "https://github.com/pearlfortune/pearl-miner/releases/download/v2.4.8/pearlfortune-v2.4.8.tar.gz",
+        "algo": "quantus",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23543,stratum+ssl://fast-hk2.innovpool.com:23543,stratum+ssl://hk.innovpool.com:23543",
+        "pass": "x"
+      }
+    }
+  ]
+}

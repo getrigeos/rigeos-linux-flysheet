@@ -1,0 +1,22 @@
+{
+  "name": "PRL.PeakMiner.pearlfortune.linux.2.22.6",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://global.pearlfortune.org:8888",
+        "stratum+ssl://jp.pearlfortune.org:8888"
+      ],
+      "miner_config": {
+        "miner": "peakminer",
+        "software_version": "2.22.6",
+        "install_url": "https://github.com/peakminer/peakminer/releases/download/v2.22.6/peakminer-2.22.6.tar.gz",
+        "algo": "pearlhash",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://global.pearlfortune.org:8888,stratum+ssl://jp.pearlfortune.org:8888",
+        "pass": "x"
+      }
+    }
+  ]
+}

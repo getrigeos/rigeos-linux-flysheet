@@ -1,0 +1,25 @@
+{
+  "name": "NOID.SRBMiner-Multi.innovlab.linux.hk.3.9.8",
+  "coin": "NOID",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:23843",
+        "stratum+ssl://fast-hk2.innovpool.com:23843",
+        "stratum+ssl://hk.innovpool.com:23843",
+        "stratum+ssl://hk2.innovpool.com:23843"
+      ],
+      "miner_config": {
+        "miner": "srbminer_custom",
+        "software_version": "3.9.8",
+        "install_url": "https://github.com/doktor83/SRBMiner-Multi/releases/download/3.9.8/srbminer_custom-3.9.8.tar.gz",
+        "algo": "noid",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23843,stratum+ssl://fast-hk2.innovpool.com:23843,stratum+ssl://hk.innovpool.com:23843,stratum+ssl://hk2.innovpool.com:23843",
+        "pass": "x",
+        "user_config": "--disable-cpu --algorithm noid --pool fast-hk1.innovpool.com:23843,fast-hk2.innovpool.com:23843,hk.innovpool.com:23843,hk2.innovpool.com:23843 --tls true,true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PRL.pfminer.kryptex.linux.2.4.8",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://prl.kryptex.network:8048",
+        "stratum+ssl://prl-hk.kryptex.network:8048",
+        "stratum+ssl://prl-eu.kryptex.network:8048"
+      ],
+      "miner_config": {
+        "miner": "pearlfortune",
+        "software_version": "2.4.8",
+        "install_url": "https://github.com/pearlfortune/pearl-miner/releases/download/v2.4.8/pearlfortune-v2.4.8.tar.gz",
+        "algo": "pearlhash",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://prl.kryptex.network:8048,stratum+ssl://prl-hk.kryptex.network:8048,stratum+ssl://prl-eu.kryptex.network:8048",
+        "pass": "x"
+      }
+    }
+  ]
+}

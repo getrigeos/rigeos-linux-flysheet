@@ -1,0 +1,24 @@
+{
+  "name": "NEB.PeakMiner.innovlab.linux.eu.2.22.6",
+  "coin": "NEB",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast1-ru.innovpool.com:4370",
+        "stratum+ssl://fast2-ru.innovpool.com:4370",
+        "stratum+ssl://eu3.innovpool.com:4370",
+        "stratum+ssl://neb.innovpool.com:4370"
+      ],
+      "miner_config": {
+        "miner": "peakminer",
+        "software_version": "2.22.6",
+        "install_url": "https://github.com/peakminer/peakminer/releases/download/v2.22.6/peakminer-2.22.6.tar.gz",
+        "algo": "neb",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast1-ru.innovpool.com:4370,stratum+ssl://fast2-ru.innovpool.com:4370,stratum+ssl://eu3.innovpool.com:4370,stratum+ssl://neb.innovpool.com:4370",
+        "pass": "x"
+      }
+    }
+  ]
+}

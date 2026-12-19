@@ -1,0 +1,23 @@
+{
+  "name": "QUAN.onezerominer.kryptex.linux.1.8.7",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://qtc.kryptex.network:8049",
+        "stratum+ssl://qtc-hk.kryptex.network:8049",
+        "stratum+ssl://qtc-eu.kryptex.network:8049"
+      ],
+      "miner_config": {
+        "miner": "onezerominer",
+        "software_version": "1.8.7",
+        "install_url": "https://github.com/OneZeroMiner/onezerominer/releases/download/v1.8.7/onezerominer-1.8.7.tar.gz",
+        "algo": "quantus",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://qtc.kryptex.network:8049,stratum+ssl://qtc-hk.kryptex.network:8049,stratum+ssl://qtc-eu.kryptex.network:8049",
+        "pass": "x"
+      }
+    }
+  ]
+}

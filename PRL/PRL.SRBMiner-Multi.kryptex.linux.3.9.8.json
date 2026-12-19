@@ -1,0 +1,24 @@
+{
+  "name": "PRL.SRBMiner-Multi.kryptex.linux.3.9.8",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://prl.kryptex.network:8048",
+        "stratum+ssl://prl-hk.kryptex.network:8048",
+        "stratum+ssl://prl-eu.kryptex.network:8048"
+      ],
+      "miner_config": {
+        "miner": "srbminer_custom",
+        "software_version": "3.9.8",
+        "install_url": "https://github.com/doktor83/SRBMiner-Multi/releases/download/3.9.8/srbminer_custom-3.9.8.tar.gz",
+        "algo": "pearlhash",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://prl.kryptex.network:8048,stratum+ssl://prl-hk.kryptex.network:8048,stratum+ssl://prl-eu.kryptex.network:8048",
+        "pass": "x",
+        "user_config": "--disable-cpu --algorithm pearlhash --pool prl.kryptex.network:8048,prl-hk.kryptex.network:8048,prl-eu.kryptex.network:8048 --tls true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+      }
+    }
+  ]
+}

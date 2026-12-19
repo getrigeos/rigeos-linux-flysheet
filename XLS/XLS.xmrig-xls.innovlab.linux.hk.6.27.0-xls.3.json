@@ -1,0 +1,24 @@
+{
+  "name": "XLS.xmrig-xls.innovlab.linux.hk.6.27.0-xls.3",
+  "coin": "XLS",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:24043",
+        "stratum+ssl://fast-hk2.innovpool.com:24043",
+        "stratum+ssl://hk.innovpool.com:24043",
+        "stratum+ssl://hk2.innovpool.com:24043"
+      ],
+      "miner_config": {
+        "miner": "xmrig-xls",
+        "software_version": "6.27.0-xls.3",
+        "install_url": "https://github.com/getrigeos/xmrig-xls/releases/download/v6.27.0-xls.3/xmrig-xls-6.27.0_xls.3.tar.gz",
+        "algo": "rx/0",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:24043,stratum+ssl://fast-hk2.innovpool.com:24043,stratum+ssl://hk.innovpool.com:24043,stratum+ssl://hk2.innovpool.com:24043",
+        "pass": "x"
+      }
+    }
+  ]
+}

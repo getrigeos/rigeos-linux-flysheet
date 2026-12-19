@@ -1,0 +1,24 @@
+{
+  "name": "QUAN.SRBMiner-Multi.kryptex.linux.3.9.8",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://qtc.kryptex.network:8049",
+        "stratum+ssl://qtc-hk.kryptex.network:8049",
+        "stratum+ssl://qtc-eu.kryptex.network:8049"
+      ],
+      "miner_config": {
+        "miner": "srbminer_custom",
+        "software_version": "3.9.8",
+        "install_url": "https://github.com/doktor83/SRBMiner-Multi/releases/download/3.9.8/srbminer_custom-3.9.8.tar.gz",
+        "algo": "quantus",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://qtc.kryptex.network:8049,stratum+ssl://qtc-hk.kryptex.network:8049,stratum+ssl://qtc-eu.kryptex.network:8049",
+        "pass": "x",
+        "user_config": "--disable-cpu --algorithm quantus --pool qtc.kryptex.network:8049,qtc-hk.kryptex.network:8049,qtc-eu.kryptex.network:8049 --tls true,true,true --wallet %WAL%.%WORKER_NAME% --password x"
+      }
+    }
+  ]
+}

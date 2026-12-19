@@ -1,0 +1,24 @@
+{
+  "name": "QUAN.INVminer.innovlab.linux.hk.2.3.0.11",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:23543",
+        "stratum+ssl://fast-hk2.innovpool.com:23543",
+        "stratum+ssl://hk.innovpool.com:23543"
+      ],
+      "miner_config": {
+        "miner": "invminer",
+        "software_version": "2.3.0.11",
+        "install_url": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.11/invminer-2.3.0.11.tar.gz",
+        "algo": "quan",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23543,stratum+ssl://fast-hk2.innovpool.com:23543,stratum+ssl://hk.innovpool.com:23543",
+        "pass": "x",
+        "user_config": "--coin quan"
+      }
+    }
+  ]
+}

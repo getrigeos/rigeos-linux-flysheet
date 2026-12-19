@@ -1,0 +1,23 @@
+{
+  "name": "QUAN.PeakMiner.innovlab.linux.hk.2.22.6",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://fast-hk1.innovpool.com:23543",
+        "stratum+ssl://fast-hk2.innovpool.com:23543",
+        "stratum+ssl://hk.innovpool.com:23543"
+      ],
+      "miner_config": {
+        "miner": "peakminer",
+        "software_version": "2.22.6",
+        "install_url": "https://github.com/peakminer/peakminer/releases/download/v2.22.6/peakminer-2.22.6.tar.gz",
+        "algo": "quantus",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23543,stratum+ssl://fast-hk2.innovpool.com:23543,stratum+ssl://hk.innovpool.com:23543",
+        "pass": "x"
+      }
+    }
+  ]
+}

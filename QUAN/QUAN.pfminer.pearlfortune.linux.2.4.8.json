@@ -1,0 +1,21 @@
+{
+  "name": "QUAN.pfminer.pearlfortune.linux.2.4.8",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl-login://quantus.pearlfortune.org:7000"
+      ],
+      "miner_config": {
+        "miner": "pearlfortune",
+        "software_version": "2.4.8",
+        "install_url": "https://github.com/pearlfortune/pearl-miner/releases/download/v2.4.8/pearlfortune-v2.4.8.tar.gz",
+        "algo": "quantus",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl-login://quantus.pearlfortune.org:7000",
+        "pass": "x"
+      }
+    }
+  ]
+}
